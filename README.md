@@ -1,5 +1,5 @@
 # 💫 About Me:
-# # Hey, I'm Hridul! 👋<br><br>🎓 First-Year B.Sc. Student @ University of British Columbia (UBC)<br><br>🤖 Exploring the intersection of Artificial Intelligence, Computer Science & Software Engineering.<br><br>🚀 Building AI-powered applications, intelligent agents, and technology for real-world impact.<br><br>💡 Curious mind. Continuous learner. Always building.
+# Hey, I'm Hridul! 👋<br><br>🎓 First-Year B.Sc. Student @ University of British Columbia (UBC)<br><br>🤖 Exploring the intersection of Artificial Intelligence, Computer Science & Software Engineering.<br><br>🚀 Building AI-powered applications, intelligent agents, and technology for real-world impact.<br><br>💡 Curious mind. Continuous learner. Always building.
 
 
 ## 🌐 Socials:
